@@ -1,0 +1,54 @@
+<section id="hero" class="relative w-full min-h-[100vh] bg-gradient-to-l from-brand-200 to-brand-300 flex items-center justify-center overflow-hidden [clip-path:ellipse(200%_100%_at_50%_0%)] md:[clip-path:ellipse(100%_92%_at_50%_0%)]">
+  <div class="absolute inset-0 overflow-hidden z-0 pointer-events-none before:content-[''] before:absolute before:rounded-full before:bg-white/5 before:w-[400px] before:h-[400px] before:-top-[100px] before:-left-[100px] before:animate-[float_8s_ease-in-out_infinite] after:content-[''] after:absolute after:rounded-full after:bg-white/5 after:w-[300px] after:h-[300px] after:-bottom-[80px] after:-right-[80px] after:animate-[float_8s_ease-in-out_infinite] after:-animation-delay-4s"></div>
+
+  <div class="text-center text-white z-10 px-4 sm:px-6 max-w-3xl mt-[80px] md:mt-[60px]">
+
+    <!-- Available for Hire Badge -->
+    <div class="inline-flex items-center gap-2 bg-white/15 border border-white/30 backdrop-blur-sm rounded-full px-4 py-2 mb-5 font-body text-[0.82rem] font-semibold tracking-wide" data-aos="fade-down">
+      <span class="relative flex h-2.5 w-2.5">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-400"></span>
+      </span>
+      Available for Freelance &amp; Full-Time
+    </div>
+
+    <p class="font-body text-base md:text-lg opacity-90 mb-2 md:mb-3 tracking-wide" data-aos="fade-down" data-aos-delay="50">👋 Hello There, I'm</p>
+    <h1 class="font-hero text-4xl sm:text-5xl md:text-6xl lg:text-[4.2rem] font-bold [text-shadow:3px_5px_12px_rgba(0,0,0,0.4)] leading-[1.2] md:leading-[1.1] mb-[18px]" data-aos="fade-right" data-aos-delay="100">ANAND KASAUDHAN</h1>
+    <div class="font-heading text-lg sm:text-xl md:text-2xl lg:text-[1.6rem] tracking-[1px] md:tracking-[2px] uppercase text-white/90 min-h-[2.5rem] md:min-h-[2rem] mb-5" data-aos="fade-left" data-aos-delay="200">
+      <span>{{ displayedText }}</span><span class="animate-[blink_0.7s_step-end_infinite] text-brand-100 font-light">|</span>
+    </div>
+    <p class="font-body text-sm sm:text-base opacity-85 max-w-[560px] mx-auto mb-8 leading-[1.8]" data-aos="fade-up" data-aos-delay="300">
+      B.Tech CSE student from Greater Noida, India. I build modern, scalable web apps with clean code and great UX. Ready to turn your ideas into reality.
+    </p>
+
+    <!-- CTAs -->
+    <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-8" data-aos="fade-up" data-aos-delay="400">
+      <button (click)="scrollToContact()" class="px-6 py-3 sm:px-8 sm:py-3 rounded-full text-[0.95rem] font-body font-semibold cursor-pointer transition-all duration-500 flex items-center justify-center gap-2 bg-white text-brand-300 border-2 border-white hover:bg-transparent hover:text-white hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(0,0,0,0.2)]">
+        <i class="fa fa-envelope text-[0.9rem]"></i> Hire Me
+      </button>
+      <button (click)="scrollToProjects()" class="px-6 py-3 sm:px-8 sm:py-3 rounded-full text-[0.95rem] font-body font-semibold cursor-pointer transition-all duration-500 flex items-center justify-center gap-2 bg-transparent text-white border-2 border-white/70 hover:bg-white/15 hover:border-white hover:-translate-y-0.5">
+        <i class="fa fa-folder-open text-[0.9rem]"></i> My Work
+      </button>
+    </div>
+
+    <!-- Social Links -->
+    <div class="flex items-center justify-center gap-4" data-aos="fade-up" data-aos-delay="500">
+      <a href="https://github.com/anandkasaudhan" target="_blank" rel="noopener" aria-label="GitHub"
+         class="w-10 h-10 flex items-center justify-center rounded-full bg-white/15 border border-white/30 text-white text-[1.1rem] transition-all duration-300 hover:bg-white hover:text-brand-300 hover:-translate-y-1">
+        <i class="fa fa-github"></i>
+      </a>
+      <a href="https://linkedin.com/in/anandkasaudhan" target="_blank" rel="noopener" aria-label="LinkedIn"
+         class="w-10 h-10 flex items-center justify-center rounded-full bg-white/15 border border-white/30 text-white text-[1.1rem] transition-all duration-300 hover:bg-white hover:text-brand-300 hover:-translate-y-1">
+        <i class="fa fa-linkedin"></i>
+      </a>
+      <a href="mailto:anandkota9151@gmail.com" aria-label="Email"
+         class="w-10 h-10 flex items-center justify-center rounded-full bg-white/15 border border-white/30 text-white text-[1.1rem] transition-all duration-300 hover:bg-white hover:text-brand-300 hover:-translate-y-1">
+        <i class="fa fa-envelope"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="absolute bottom-20 left-1/2 -translate-x-1/2 z-10">
+    <span class="block w-6 h-10 border-2 border-white/60 rounded-xl relative before:content-[''] before:absolute before:top-1.5 before:left-1/2 before:-translate-x-1/2 before:w-1 before:h-2 before:bg-white before:rounded-sm before:animate-[scrollDown_1.5s_ease_infinite]"></span>
+  </div>
+</section>

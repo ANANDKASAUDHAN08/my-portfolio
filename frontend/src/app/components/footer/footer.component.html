@@ -1,0 +1,67 @@
+<footer class="bg-[#1a1a1a] text-white text-center relative pt-10 md:pt-[60px]">
+  <button (click)="scrollToTop()" class="absolute -top-6 left-1/2 -translate-x-1/2 bg-white border-none rounded-full w-12 h-12 flex items-center justify-center cursor-pointer shadow-[0_4px_15px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-x-1/2 hover:-translate-y-1.5 hover:shadow-[0_8px_25px_rgba(0,0,0,0.4)]" data-aos="fade-down">
+    <i class="fa fa-arrow-circle-up text-[2rem] bg-gradient-to-r from-brand-300 to-brand-200 bg-clip-text text-transparent"></i>
+  </button>
+
+  <h2 class="font-logo text-3xl sm:text-[2.6rem] px-4 font-bold mb-2 tracking-[2px]" data-aos="flip-up">Anand Kasaudhan</h2>
+  <p class="font-body text-white/60 text-[0.9rem] mb-6" data-aos="fade-up">Full Stack Developer &bull; Available for Hire</p>
+
+  <!-- Social Links -->
+  <div class="flex justify-center gap-4 mb-10" data-aos="zoom-in">
+    <a href="https://github.com/anandkasaudhan" target="_blank" rel="noopener" aria-label="GitHub"
+       class="w-11 h-11 flex items-center justify-center rounded-full bg-white/10 text-white/70 text-[1.2rem] transition-all duration-300 hover:bg-white hover:text-[#1a1a1a] hover:-translate-y-1">
+      <i class="fa fa-github"></i>
+    </a>
+    <a href="https://linkedin.com/in/anandkasaudhan" target="_blank" rel="noopener" aria-label="LinkedIn"
+       class="w-11 h-11 flex items-center justify-center rounded-full bg-white/10 text-white/70 text-[1.2rem] transition-all duration-300 hover:bg-[#0A66C2] hover:text-white hover:-translate-y-1">
+      <i class="fa fa-linkedin"></i>
+    </a>
+    <a href="mailto:anandkota9151@gmail.com" aria-label="Email"
+       class="w-11 h-11 flex items-center justify-center rounded-full bg-white/10 text-white/70 text-[1.2rem] transition-all duration-300 hover:bg-brand-300 hover:text-white hover:-translate-y-1">
+      <i class="fa fa-envelope"></i>
+    </a>
+    <a href="https://wa.me/919151000000?text=Hi%20Anand%2C%20I%20would%20like%20to%20hire%20you." target="_blank" rel="noopener" aria-label="WhatsApp"
+       class="w-11 h-11 flex items-center justify-center rounded-full bg-white/10 text-white/70 text-[1.2rem] transition-all duration-300 hover:bg-green-500 hover:text-white hover:-translate-y-1">
+      <i class="fa fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <div class="border-t border-white/10 pt-10 pb-5">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-[30px] mb-10">
+        <div class="flex flex-col" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="font-body text-[1rem] font-bold mb-3 text-brand-100 uppercase tracking-[1px]">Anand</h3>
+          <p class="font-body text-[0.9rem] text-white/60 leading-[1.6]">Full Stack Web & Android Developer. Open to freelance and full-time roles.</p>
+        </div>
+        <div class="flex flex-col" data-aos="fade-up" data-aos-delay="150">
+          <h3 class="font-body text-[1rem] font-bold mb-3 text-brand-100 uppercase tracking-[1px]">Quick Links</h3>
+          <ul class="flex flex-col gap-2">
+            @for (link of quickLinks; track link.label) {
+              <li>
+                <button (click)="scrollTo(link.href)" class="font-body text-[0.9rem] text-white/60 hover:text-white transition-colors duration-300 cursor-pointer bg-transparent border-none">
+                  {{ link.label }}
+                </button>
+              </li>
+            }
+          </ul>
+        </div>
+        <div class="flex flex-col" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="font-body text-[1rem] font-bold mb-3 text-brand-100 uppercase tracking-[1px]">Contact</h3>
+          <p class="font-body text-[0.9rem] text-white/60 leading-[1.8]">
+            <a href="mailto:anandkota9151@gmail.com" class="hover:text-white transition-colors duration-300">anandkota9151&#64;gmail.com</a><br>
+            Greater Noida, U.P., India
+          </p>
+        </div>
+        <div class="flex flex-col" data-aos="fade-up" data-aos-delay="250">
+          <h3 class="font-body text-[1rem] font-bold mb-3 text-brand-100 uppercase tracking-[1px]">Status</h3>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+            <span class="font-body text-[0.9rem] text-green-400 font-semibold">Available for Work</span>
+          </div>
+          <p class="font-body text-[0.85rem] text-white/50 leading-[1.6]">Freelance &amp; Full-Time<br>Response within 24 hrs</p>
+        </div>
+      </div>
+      <p class="font-body text-[0.82rem] text-white/40 mt-5">&copy; {{ currentYear }} Anand Kasaudhan. All Rights Reserved. Built with ❤️ using Angular.</p>
+    </div>
+  </div>
+</footer>

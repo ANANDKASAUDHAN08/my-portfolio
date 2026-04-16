@@ -1,0 +1,87 @@
+<section class="relative bg-[url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1400')] bg-center bg-cover bg-no-repeat bg-fixed" id="contact">
+  <!-- Toast Notification -->
+  @if (toast) {
+    <div class="fixed top-[90px] right-6 z-[9999] flex items-center gap-2.5 px-[22px] py-[14px] rounded-xl font-body font-semibold text-[0.95rem] shadow-[0_10px_30px_rgba(0,0,0,0.25)] animate-[slideIn_0.4s_ease]"
+         [ngClass]="{'bg-[#16a34a] text-white': toast.type === 'success', 'bg-[#dc2626] text-white': toast.type === 'error'}">
+      <i class="fa text-[1.1rem]" [ngClass]="{'fa-check-circle': toast.type === 'success', 'fa-times-circle': toast.type === 'error'}"></i>
+      {{ toast.msg }}
+    </div>
+  }
+
+  <div class="bg-[rgba(10,5,20,0.88)] py-16 md:py-[100px]">
+    <div class="container-custom">
+      <div class="text-center mb-12 md:mb-[60px]" data-aos="fade-up">
+        <span class="block font-body text-[0.78rem] font-bold tracking-[4px] text-brand-100 uppercase mb-2.5">GET IN TOUCH</span>
+        <h2 class="font-heading text-4xl sm:text-[2.8rem] text-white">Contact <span class="bg-gradient-to-r from-brand-100 to-brand-300 bg-clip-text text-transparent">Me</span></h2>
+      </div>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-10 md:gap-[50px] items-start">
+        <!-- Info Side -->
+        <div class="text-white" data-aos="fade-right">
+          <h3 class="font-heading text-[1.6rem] mb-3.5">Let's work together!</h3>
+          <p class="font-body opacity-80 leading-[1.8] mb-[30px]">I'm open to freelance opportunities, collaborations, and full-time roles. Feel free to reach out!</p>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-gradient-to-br from-brand-300 to-brand-200 rounded-xl flex items-center justify-center shrink-0"><i class="fa fa-envelope text-white text-[1rem]"></i></div>
+              <div class="flex flex-col">
+                <strong class="text-white font-body text-[0.85rem] tracking-[1px] uppercase">Email</strong>
+                <span class="text-white/70 font-body text-[0.95rem] mt-0.5">anandkota9151&#64;gmail.com</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-gradient-to-br from-brand-300 to-brand-200 rounded-xl flex items-center justify-center shrink-0"><i class="fa fa-map-marker text-white text-[1rem]"></i></div>
+              <div class="flex flex-col">
+                <strong class="text-white font-body text-[0.85rem] tracking-[1px] uppercase">Location</strong>
+                <span class="text-white/70 font-body text-[0.95rem] mt-0.5">Greater Noida, India</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-gradient-to-br from-brand-300 to-brand-200 rounded-xl flex items-center justify-center shrink-0"><i class="fa fa-briefcase text-white text-[1rem]"></i></div>
+              <div class="flex flex-col">
+                <strong class="text-white font-body text-[0.85rem] tracking-[1px] uppercase">Availability</strong>
+                <span class="text-white/70 font-body text-[0.95rem] mt-0.5">Open to Freelance &amp; Full-Time</span>
+              </div>
+            </div>
+            <!-- WhatsApp Quick Contact -->
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center shrink-0"><i class="fa fa-whatsapp text-white text-[1.2rem]"></i></div>
+              <div class="flex flex-col">
+                <strong class="text-white font-body text-[0.85rem] tracking-[1px] uppercase">WhatsApp</strong>
+                <a href="https://wa.me/919151000000?text=Hi%20Anand%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="text-green-400 font-body text-[0.95rem] mt-0.5 no-underline hover:text-green-300">Chat with me directly →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Side -->
+        <form class="bg-white/5 border border-white/10 rounded-[20px] p-6 sm:p-9 backdrop-blur-md" (ngSubmit)="submit()" data-aos="fade-left">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+            <div class="flex flex-col">
+              <label class="font-body text-[0.8rem] font-semibold text-white/70 tracking-[1px] uppercase mb-2">Your Name *</label>
+              <input type="text" [(ngModel)]="form.name" name="name" placeholder="Anand Kasaudhan" class="bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white font-body text-[0.95rem] outline-none transition-all duration-300 resize-y placeholder:text-white/35 focus:border-brand-100 focus:bg-brand-100/5" />
+            </div>
+            <div class="flex flex-col">
+              <label class="font-body text-[0.8rem] font-semibold text-white/70 tracking-[1px] uppercase mb-2">Your Email *</label>
+              <input type="email" [(ngModel)]="form.email" name="email" placeholder="anand&#64;example.com" class="bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white font-body text-[0.95rem] outline-none transition-all duration-300 resize-y placeholder:text-white/35 focus:border-brand-100 focus:bg-brand-100/5" />
+            </div>
+          </div>
+          <div class="flex flex-col mb-5">
+            <label class="font-body text-[0.8rem] font-semibold text-white/70 tracking-[1px] uppercase mb-2">Subject</label>
+            <input type="text" [(ngModel)]="form.subject" name="subject" placeholder="Project Inquiry" class="bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white font-body text-[0.95rem] outline-none transition-all duration-300 resize-y placeholder:text-white/35 focus:border-brand-100 focus:bg-brand-100/5" />
+          </div>
+          <div class="flex flex-col mb-5">
+            <label class="font-body text-[0.8rem] font-semibold text-white/70 tracking-[1px] uppercase mb-2">Message *</label>
+            <textarea [(ngModel)]="form.message" name="message" rows="5" placeholder="Tell me about your project..." class="bg-white/5 border border-white/15 rounded-xl px-4 py-3 text-white font-body text-[0.95rem] outline-none transition-all duration-300 resize-y placeholder:text-white/35 focus:border-brand-100 focus:bg-brand-100/5"></textarea>
+          </div>
+          <button type="submit" class="flex items-center justify-center gap-2.5 w-full p-3.5 bg-gradient-to-r from-brand-300 to-brand-200 text-white border-none rounded-xl font-body font-bold text-[1rem] cursor-pointer transition-all duration-300 hover:not-disabled:-translate-y-0.5 hover:not-disabled:shadow-[0_8px_25px_rgba(192,57,43,0.4)] disabled:opacity-60 disabled:cursor-not-allowed" [disabled]="loading">
+            @if (loading) {
+              <i class="fa fa-spinner fa-spin"></i> Sending...
+            } @else {
+              <i class="fa fa-paper-plane"></i> Send Message
+            }
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

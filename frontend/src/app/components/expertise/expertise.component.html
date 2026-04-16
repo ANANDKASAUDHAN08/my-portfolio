@@ -1,0 +1,49 @@
+<section class="section-padding bg-[var(--bg-secondary)] transition-colors duration-500" id="expertise">
+  <div class="container-custom">
+    <div class="text-center mb-[60px]" data-aos="fade-up">
+      <span class="section-label">WHAT I DO</span>
+      <h2 class="section-title">My <span class="text-gradient">Services</span></h2>
+      <p class="font-body text-[var(--text-secondary)] mt-3 text-[0.95rem] max-w-xl mx-auto">
+        Transparent pricing. Fast delivery. clean code — every project, every time.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] sm:gap-6 lg:gap-[30px]">
+      @for (s of services; track s.title; let i = $index) {
+        <div class="relative bg-[var(--bg-primary)] border border-[var(--border-color)] rounded-[20px] p-6 lg:p-[35px_30px] overflow-hidden transition-all duration-350 hover:-translate-y-2 hover:shadow-[0_20px_50px_rgba(192,57,43,0.15)] hover:border-[rgba(192,57,43,0.3)] group flex flex-col gap-4" data-aos="fade-up" [attr.data-aos-delay]="i * 100">
+
+          <!-- Icon -->
+          <div class="inline-flex items-center justify-center w-[68px] h-[68px] rounded-full bg-[var(--bg-secondary)] border border-[var(--border-color)] transition-all duration-350 group-hover:bg-gradient-to-br group-hover:from-brand-300 group-hover:to-brand-200 shrink-0">
+            <i class="fa {{ s.icon }} text-[1.8rem] text-brand-300 transition-colors duration-350 group-hover:text-white"></i>
+          </div>
+
+          <div class="flex-1">
+            <h3 class="font-heading text-[1.15rem] text-[var(--text-primary)] mb-2">{{ s.title }}</h3>
+            <p class="font-body text-[0.9rem] text-[var(--text-secondary)] leading-[1.7]">{{ s.desc }}</p>
+          </div>
+
+          <!-- Pricing & Time Row -->
+          <div class="flex items-center justify-between pt-3 border-t border-[var(--border-color)]">
+            <span class="font-body font-bold text-[0.85rem] text-brand-300 flex items-center gap-1">
+              <i class="fa fa-tag text-[0.75rem]"></i> {{ s.badge }}
+            </span>
+            <span class="font-body text-[0.8rem] text-[var(--text-secondary)] flex items-center gap-1">
+              <i class="fa fa-clock-o text-[0.8rem]"></i> {{ s.time }}
+            </span>
+          </div>
+
+          <!-- Hover gradient overlay -->
+          <div class="absolute inset-0 rounded-[20px] bg-gradient-to-br from-[rgba(192,57,43,0.04)] to-[rgba(142,68,173,0.04)] opacity-0 transition-opacity duration-350 pointer-events-none group-hover:opacity-100"></div>
+        </div>
+      }
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="text-center mt-12" data-aos="fade-up">
+      <p class="font-body text-[var(--text-secondary)] mb-4 text-[0.95rem]">Have a custom requirement? Let's talk!</p>
+      <a href="mailto:anandkota9151@gmail.com"
+         class="inline-flex items-center gap-2 px-8 py-3 bg-gradient-to-r from-brand-300 to-brand-200 text-white rounded-full font-body font-semibold text-[0.95rem] no-underline transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(192,57,43,0.4)]">
+        <i class="fa fa-envelope"></i> Get a Free Quote
+      </a>
+    </div>
+  </div>
+</section>

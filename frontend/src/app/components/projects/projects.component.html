@@ -1,0 +1,38 @@
+<section class="section-padding bg-[var(--bg-secondary)] transition-colors duration-500" id="projects">
+  <div class="container-custom">
+    <div class="text-center mb-[60px]" data-aos="fade-up">
+      <span class="section-label">WHAT I'VE BUILT</span>
+      <h2 class="section-title">My <span class="text-gradient">Projects</span></h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[30px] sm:gap-6 lg:gap-[30px]">
+      @for (p of projects; track p.id; let i = $index) {
+        <div class="bg-[var(--bg-primary)] border border-[var(--border-color)] rounded-[20px] overflow-hidden transition-all duration-350 hover:-translate-y-2 hover:shadow-[0_20px_50px_rgba(0,0,0,0.15)] group flex flex-col" data-aos="fade-up" [attr.data-aos-delay]="i * 120">
+          <div class="relative h-[210px] overflow-hidden">
+            <img [src]="p.image" [alt]="p.title" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-br from-[rgba(192,57,43,0.85)] to-[rgba(142,68,173,0.85)] flex items-center justify-center opacity-0 transition-opacity duration-350 group-hover:opacity-100">
+              <div class="flex gap-3.5">
+                <a [href]="p.liveUrl" target="_blank" class="flex items-center gap-1.5 px-5 py-2.5 rounded-full font-body font-semibold text-[0.9rem] no-underline transition-all duration-250 bg-white text-brand-300 hover:scale-105">
+                  <i class="fa fa-external-link"></i> Live
+                </a>
+                <a [href]="p.githubUrl" target="_blank" class="flex items-center gap-1.5 px-5 py-2.5 rounded-full font-body font-semibold text-[0.9rem] no-underline transition-all duration-250 bg-[#1a1a1a] text-white hover:scale-105">
+                  <i class="fa fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-heading text-[1.2rem] text-[var(--text-primary)] mb-2.5">{{ p.title }}</h3>
+              <p class="font-body text-[0.9rem] text-[var(--text-secondary)] leading-[1.7] mb-4">{{ p.description }}</p>
+            </div>
+            <div class="flex flex-wrap gap-2 mt-auto">
+              @for (t of p.techStack; track t) {
+                <span class="px-3 py-1 bg-[var(--bg-secondary)] border border-[var(--border-color)] rounded-full font-body text-[0.78rem] text-brand-200 font-semibold">{{ t }}</span>
+              }
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

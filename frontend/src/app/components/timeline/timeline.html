@@ -1,0 +1,54 @@
+<section class="section-padding bg-[var(--bg-primary)] transition-colors duration-500" id="timeline">
+  <div class="container-custom">
+    <div class="text-center mb-[60px]" data-aos="fade-up">
+      <span class="section-label">MY JOURNEY</span>
+      <h2 class="section-title">How I Got <span class="text-gradient">Here</span></h2>
+      <p class="font-body text-[var(--text-secondary)] mt-3 text-[0.95rem] max-w-lg mx-auto">
+        From curious student to full stack developer — here's my story.
+      </p>
+    </div>
+
+    <!-- Timeline -->
+    <div class="relative">
+      <!-- Center line -->
+      <div class="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-brand-300 via-brand-200 to-brand-300 opacity-30"></div>
+
+      <div class="flex flex-col gap-8 md:gap-12">
+        @for (m of milestones; track m.year; let i = $index) {
+          <div class="relative flex flex-col md:flex-row items-center gap-0 md:gap-8"
+               [class.md:flex-row-reverse]="m.side === 'right'"
+               data-aos="fade-up"
+               [attr.data-aos-delay]="i * 100">
+
+            <!-- Card -->
+            <div class="w-full md:w-[calc(50%-2.5rem)]"
+                 [class.md:text-right]="m.side === 'left'">
+              <div [class]="m.highlight
+                    ? 'bg-gradient-to-br from-brand-300/10 to-brand-200/10 border-2 border-brand-300/40 rounded-[20px] p-6 shadow-[0_8px_30px_rgba(192,57,43,0.15)]'
+                    : 'bg-[var(--bg-secondary)] border border-[var(--border-color)] rounded-[20px] p-6 hover:border-brand-300/30 hover:shadow-[0_8px_25px_rgba(192,57,43,0.08)] transition-all duration-300'">
+                <span class="inline-block font-mono font-bold text-[0.78rem] tracking-[2px] text-brand-300 uppercase mb-2">{{ m.year }}</span>
+                <h3 class="font-heading text-[1.1rem] text-[var(--text-primary)] mb-1">{{ m.title }}</h3>
+                <h4 class="font-body text-[0.82rem] font-semibold text-brand-200 mb-2">{{ m.subtitle }}</h4>
+                <p class="font-body text-[0.9rem] text-[var(--text-secondary)] leading-[1.7]">{{ m.desc }}</p>
+                @if (m.highlight) {
+                  <span class="inline-flex items-center gap-1.5 mt-3 bg-green-500/15 text-green-600 dark:text-green-400 rounded-full px-3 py-1 text-[0.78rem] font-body font-bold">
+                    <span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>
+                    Available Right Now
+                  </span>
+                }
+              </div>
+            </div>
+
+            <!-- Center dot -->
+            <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-gradient-to-br from-brand-300 to-brand-200 items-center justify-center shadow-[0_4px_15px_rgba(192,57,43,0.4)] z-10 shrink-0">
+              <i class="fa {{ m.icon }} text-white text-[1rem]"></i>
+            </div>
+
+            <!-- Spacer for opposite side -->
+            <div class="hidden md:block w-[calc(50%-2.5rem)]"></div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

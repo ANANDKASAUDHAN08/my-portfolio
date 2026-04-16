@@ -1,0 +1,65 @@
+<section class="section-padding bg-[var(--bg-secondary)] transition-colors duration-500" id="why-me">
+  <div class="container-custom">
+    <div class="text-center mb-[60px]" data-aos="fade-up">
+      <span class="section-label">WHY CHOOSE ME</span>
+      <h2 class="section-title">Why <span class="text-gradient">Hire Me?</span></h2>
+      <p class="font-body text-[var(--text-secondary)] mt-3 text-[0.95rem] max-w-xl mx-auto">
+        Here's what you get when you work with me — beyond just code.
+      </p>
+    </div>
+
+    <!-- USP Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+      @for (r of reasons; track r.title; let i = $index) {
+        <div class="bg-[var(--bg-primary)] border border-[var(--border-color)] rounded-[20px] p-6 transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_16px_40px_rgba(0,0,0,0.1)] group"
+             data-aos="fade-up" [attr.data-aos-delay]="i * 80">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br {{ r.color }} flex items-center justify-center mb-4 shadow-lg group-hover:scale-110 transition-transform duration-300">
+            <i class="fa {{ r.icon }} text-white text-[1.1rem]"></i>
+          </div>
+          <h3 class="font-heading text-[1.05rem] text-[var(--text-primary)] mb-2">{{ r.title }}</h3>
+          <p class="font-body text-[0.9rem] text-[var(--text-secondary)] leading-[1.7]">{{ r.desc }}</p>
+        </div>
+      }
+    </div>
+
+    <!-- Process Section -->
+    <div class="text-center mb-10" data-aos="fade-up">
+      <span class="section-label">HOW I WORK</span>
+      <h3 class="font-heading text-2xl sm:text-3xl text-[var(--text-primary)]">My <span class="text-gradient">Process</span></h3>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      @for (p of process; track p.step; let i = $index) {
+        <div class="relative text-center" data-aos="fade-up" [attr.data-aos-delay]="i * 100">
+          <!-- Connector line -->
+          @if (i < process.length - 1) {
+            <div class="hidden lg:block absolute top-7 left-[calc(50%+2rem)] right-[-calc(50%-2rem)] h-[2px] bg-gradient-to-r from-brand-300/50 to-transparent z-0"></div>
+          }
+          <div class="relative z-10 inline-flex items-center justify-center w-14 h-14 rounded-full bg-gradient-to-br from-brand-300 to-brand-200 text-white font-hero font-bold text-[1.1rem] mb-4 shadow-[0_4px_15px_rgba(192,57,43,0.35)]">
+            {{ p.step }}
+          </div>
+          <h4 class="font-heading text-[1rem] text-[var(--text-primary)] mb-2">{{ p.title }}</h4>
+          <p class="font-body text-[0.88rem] text-[var(--text-secondary)] leading-[1.6]">{{ p.desc }}</p>
+        </div>
+      }
+    </div>
+
+    <!-- Final CTA -->
+    <div class="text-center mt-14" data-aos="zoom-in">
+      <div class="inline-block bg-gradient-to-br from-brand-300/10 to-brand-200/10 border border-brand-300/20 rounded-[24px] px-8 py-8 sm:px-12">
+        <h3 class="font-heading text-2xl sm:text-3xl text-[var(--text-primary)] mb-3">Ready to start your project?</h3>
+        <p class="font-body text-[var(--text-secondary)] mb-6 max-w-md mx-auto">Let's build something amazing together. Reach out for a free consultation — no commitment required.</p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="mailto:anandkota9151@gmail.com"
+             class="inline-flex items-center justify-center gap-2 px-8 py-3 bg-gradient-to-r from-brand-300 to-brand-200 text-white rounded-full font-body font-semibold text-[0.95rem] no-underline transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(192,57,43,0.4)]">
+            <i class="fa fa-envelope"></i> Email Me
+          </a>
+          <a href="https://wa.me/919151000000?text=Hi%20Anand%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+             target="_blank" rel="noopener"
+             class="inline-flex items-center justify-center gap-2 px-8 py-3 bg-green-500 text-white rounded-full font-body font-semibold text-[0.95rem] no-underline transition-all duration-300 hover:-translate-y-1 hover:bg-green-600 hover:shadow-[0_8px_25px_rgba(34,197,94,0.4)]">
+            <i class="fa fa-whatsapp"></i> WhatsApp Me
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

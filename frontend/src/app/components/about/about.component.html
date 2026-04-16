@@ -1,0 +1,63 @@
+<section class="section-padding bg-[var(--bg-primary)] transition-colors duration-500" id="about">
+  <div class="container-custom">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <!-- Profile Image -->
+      <div class="relative flex justify-center" data-aos="fade-right">
+        <div class="relative">
+          <!-- Outer glow ring -->
+          <div class="absolute -inset-3 rounded-full bg-gradient-to-br from-brand-300 to-brand-200 opacity-30 blur-xl z-0"></div>
+          <!-- Ring border -->
+          <div class="relative z-10 w-[260px] h-[260px] sm:w-[300px] sm:h-[300px] rounded-full bg-gradient-to-br from-brand-300 to-brand-200 p-[4px] shadow-[0_20px_60px_rgba(192,57,43,0.3)]">
+            <img
+              src="assets/avatar.png"
+              alt="Anand Kasaudhan — Full Stack Developer"
+              class="w-full h-full object-cover rounded-full"
+            />
+          </div>
+          <!-- Status badge -->
+          <div class="absolute bottom-3 right-3 z-20 flex items-center gap-1.5 bg-green-500 text-white rounded-full px-3 py-1.5 text-[0.78rem] font-body font-bold shadow-lg">
+            <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+            Open to Work
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Content -->
+      <div data-aos="fade-left">
+        <span class="section-label text-left sm:text-center md:text-left mx-auto md:mx-0">WHO AM I?</span>
+        <h2 class="font-heading text-3xl sm:text-4xl lg:text-[2.8rem] text-center md:text-left font-semibold mt-2 mb-2 md:mb-1 text-[var(--text-primary)] transition-colors duration-500">
+          About <span class="text-gradient">Me</span>
+        </h2>
+        <h4 class="font-mono text-[1rem] sm:text-[1.1rem] text-center md:text-left font-medium text-brand-200 mb-4 md:mb-5 tracking-[1px]">Full Stack Web Developer</h4>
+        <p class="font-body text-[var(--text-secondary)] leading-[1.9] mb-3.5 transition-colors duration-500">
+          I'm <strong class="text-[var(--text-primary)]">Anand Kasaudhan</strong> from <strong class="text-[var(--text-primary)]">Greater Noida, India</strong> — a passionate developer
+          who loves building modern, scalable web applications with clean code and intuitive design.
+        </p>
+        <p class="font-body text-[var(--text-secondary)] leading-[1.9] mb-3.5 transition-colors duration-500">
+          Currently pursuing my <strong class="text-[var(--text-primary)]">B.Tech in Computer Science &amp; Engineering</strong>. I specialize in
+          <strong class="text-[var(--text-primary)]">Angular, Node.js, MySQL</strong> and love exploring new technologies.
+          I'm now <strong class="text-[var(--text-primary)]">actively taking freelance projects</strong> and open to full-time opportunities.
+        </p>
+
+        <!-- Info Tags -->
+        <div class="flex flex-wrap gap-2.5 my-5 justify-center md:justify-start">
+          <div class="flex items-center gap-1.5 bg-[var(--bg-secondary)] border border-[var(--border-color)] rounded-full px-3.5 py-1.5 font-body text-[0.8rem] sm:text-[0.85rem] text-[var(--text-secondary)] transition-colors duration-500"><i class="fa fa-map-marker text-brand-300 text-[0.8rem]"></i> Greater Noida, India</div>
+          <div class="flex items-center gap-1.5 bg-[var(--bg-secondary)] border border-[var(--border-color)] rounded-full px-3.5 py-1.5 font-body text-[0.8rem] sm:text-[0.85rem] text-[var(--text-secondary)] transition-colors duration-500"><i class="fa fa-envelope text-brand-300 text-[0.8rem]"></i> anandkota9151&#64;gmail.com</div>
+          <div class="flex items-center gap-1.5 bg-[var(--bg-secondary)] border border-[var(--border-color)] rounded-full px-3.5 py-1.5 font-body text-[0.8rem] sm:text-[0.85rem] text-[var(--text-secondary)] transition-colors duration-500"><i class="fa fa-graduation-cap text-brand-300 text-[0.8rem]"></i> B.Tech CSE (Pursuing)</div>
+          <div class="flex items-center gap-1.5 bg-[var(--bg-secondary)] border border-[var(--border-color)] rounded-full px-3.5 py-1.5 font-body text-[0.8rem] sm:text-[0.85rem] text-green-600 dark:text-green-400 font-semibold border-green-400/40 transition-colors duration-500"><i class="fa fa-circle text-green-500 text-[0.6rem]"></i> Available Now</div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap gap-3 justify-center md:justify-start">
+          <button (click)="downloadCV()" class="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-[30px] md:py-[12px] bg-gradient-to-r from-brand-300 to-brand-200 border-none rounded-full text-white font-body font-semibold text-[0.95rem] cursor-pointer transition-all duration-300 shadow-[0_4px_15px_rgba(192,57,43,0.3)] hover:-translate-y-[3px] hover:shadow-[0_8px_25px_rgba(192,57,43,0.4)]">
+            <i class="fa fa-download"></i> Download CV
+          </button>
+          <a href="https://github.com/anandkasaudhan" target="_blank" rel="noopener"
+             class="inline-flex items-center justify-center gap-2 px-6 py-3 md:px-[30px] md:py-[12px] bg-[var(--bg-secondary)] border border-[var(--border-color)] rounded-full text-[var(--text-primary)] font-body font-semibold text-[0.95rem] cursor-pointer transition-all duration-300 hover:-translate-y-[3px] hover:border-brand-300 hover:text-brand-300 no-underline">
+            <i class="fa fa-github"></i> GitHub Profile
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

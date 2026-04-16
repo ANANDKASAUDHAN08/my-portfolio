@@ -1,0 +1,33 @@
+/* Smooth transitions for navbar states */
+nav {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  backface-visibility: hidden;
+  will-change: background-color, padding, box-shadow;
+}
+
+/* Nav Link Hover Effects */
+.nav-link {
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: currentColor;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateX(-50%);
+    opacity: 0.8;
+  }
+
+  &:hover {
+    &::after {
+      width: 80%;
+    }
+  }
+}
+
+/* Ensure icons and text transition smoothly */
+.transition-all {
+  transition: all 0.3s ease-in-out;
+}

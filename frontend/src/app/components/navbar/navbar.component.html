@@ -1,0 +1,51 @@
+<nav
+  [ngClass]="{'py-2.5 shadow-lg bg-white/95 backdrop-blur-sm border-b border-slate-100': isScrolled, 'py-5 bg-transparent': !isScrolled}"
+  class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
+    <a (click)="scrollTo('#hero')" [ngClass]="isScrolled ? 'text-brand-300' : 'text-white'"
+      class="font-logo text-[1.7rem] font-bold cursor-pointer tracking-widest no-underline transition-colors duration-300">ANAND</a>
+
+    <ul [ngClass]="{'translate-x-0': menuOpen, '-translate-x-full md:translate-x-0': !menuOpen}"
+      class="flex flex-col md:flex-row md:items-center gap-6 md:gap-5 fixed md:static top-0 left-0 w-full md:w-auto h-screen md:h-auto bg-gradient-to-br from-[#c0392b] to-[#8e44ad] md:bg-none justify-center md:justify-start transition-transform duration-500 ease-[cubic-bezier(0.77,0,0.175,1)] md:transition-none z-40">
+      @for (link of navLinks; track link.label) {
+      <li>
+        <a (click)="scrollTo(link.href)"
+          [ngClass]="isScrolled ? 'text-slate-600 hover:text-brand-300' : 'text-white/90 hover:text-white'"
+          class="nav-link font-mono text-2xl md:text-lg px-1 py-1 cursor-pointer transition-all duration-300 no-underline relative inline-block hover:scale-105">
+          {{ link.label }}
+        </a>
+      </li>
+      }
+    </ul>
+
+    <div class="flex items-center gap-3 z-50">
+      <!-- Hire Me Button (desktop only) -->
+      <button (click)="scrollTo('#contact')"
+        [ngClass]="isScrolled ? 'bg-brand-300 text-white hover:bg-brand-200' : 'bg-white text-brand-300 hover:bg-brand-300 hover:text-white'"
+        class="hidden md:flex items-center gap-1.5 px-4 py-2 rounded-full font-body font-bold text-[0.82rem] cursor-pointer transition-all duration-300 hover:shadow-[0_4px_15px_rgba(0,0,0,0.1)]">
+        <i class="fa fa-envelope"></i> Hire Me!
+      </button>
+      <button (click)="theme.toggle()" [title]="theme.isDark() ? 'Light mode' : 'Dark mode'"
+        [ngClass]="isScrolled ? 'text-slate-700 bg-slate-100 border-slate-200 hover:bg-slate-200' : 'text-white bg-white/15 border-white/30 hover:bg-white/30'"
+        class="border rounded-full w-[38px] h-[38px] flex items-center justify-center text-base transition-all duration-300 hover:rotate-20 cursor-pointer">
+        @if (theme.isDark()) {
+        <i class="fa fa-sun-o"></i>
+        } @else {
+        <i class="fa fa-moon-o"></i>
+        }
+      </button>
+      <button (click)="toggleMenu()"
+        class="md:hidden flex flex-col gap-1.5 bg-transparent border-none cursor-pointer p-1">
+        <span
+          [ngClass]="{'rotate-45 translate-x-[5px] translate-y-[5px]': menuOpen, 'bg-slate-800': isScrolled && !menuOpen, 'bg-white': !isScrolled || menuOpen}"
+          class="block w-6 h-0.5 rounded-sm transition-all duration-300"></span>
+        <span
+          [ngClass]="{'opacity-0': menuOpen, 'bg-slate-800': isScrolled && !menuOpen, 'bg-white': !isScrolled || menuOpen}"
+          class="block w-6 h-0.5 rounded-sm transition-all duration-300"></span>
+        <span
+          [ngClass]="{'-rotate-45 translate-x-[5px] -translate-y-[5px]': menuOpen, 'bg-slate-800': isScrolled && !menuOpen, 'bg-white': !isScrolled || menuOpen}"
+          class="block w-6 h-0.5 rounded-sm transition-all duration-300"></span>
+      </button>
+    </div>
+  </div>
+</nav>
